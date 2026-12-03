@@ -16,6 +16,7 @@ A comprehensive collection of the best resources around mobile design systems. T
   
 - [Mobile System Design Exercise: Caching Library](https://proandroiddev.com/mobile-system-design-exercise-caching-library-8b3b5f1433cd)
 - [Common Interview Mistakes](https://proandroiddev.com/common-interview-mistakes-dba0518bb6c0)
+- [Android System Design & Architecture Checklist (Kotlin, Room, WorkManager, SQLCipher)](https://github.com/yogirana5557/android-digital-products/tree/main/android-system-design-checklist)
 
 ---
 
